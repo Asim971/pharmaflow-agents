@@ -1,0 +1,34 @@
+{
+  "header": {
+    "protocol_version": "1.0.0",
+    "message_type": "task_assignment",
+    "sender": "task-manager-agent",
+    "recipient": "implementation-agents",
+    "timestamp": "2025-09-18T04:43:56+06:00"
+  },
+  "body": {
+    "task_id": "PROD_DEPLOY_PREP_001",
+    "task_title": "Production Deployment Preparation - Phase 1: Compliance Validation",
+    "task_description": "Validate DGDA API integration, data security verification, and audit trail readiness for production deployment",
+    "assigned_agent": "implementation-agents",
+    "dgda_requirements": [
+      "DGDA API integration validation",
+      "Data encryption verification",
+      "Audit trail production readiness",
+      "Regulatory reporting capabilities"
+    ],
+    "priority": "critical",
+    "deadline": "2025-09-20T17:00:00+06:00",
+    "pharmaceutical_context": {
+      "industry_focus": "bangladesh_pharmaceutical",
+      "regulatory_compliance": "dgda_required",
+      "market_segment": "crm_compliance"
+    }
+  },
+  "metadata": {
+    "coordination_id": "PROD_DEPLOY_COORD_001",
+    "quality_gates": ["dgda_compliance_gate"],
+    "communication_channel": "direct",
+    "prompt_template": "dgda-compliance-template.md"
+  }
+}

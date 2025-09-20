@@ -1,0 +1,37 @@
+{
+  "agents": {
+    "task-manager": {
+      "name": "Pharmaceutical Task Manager Agent",
+      "status": "active",
+      "capabilities": [
+        "PRD analysis and requirements extraction",
+        "Architecture coordination and validation", 
+        "Task generation and prioritization",
+        "Sprint planning and resource allocation",
+        "DGDA compliance task management"
+      ],
+      "coordination": {
+        "architecture-agent": "active",
+        "validation-required": true,
+        "communication-protocol": "real-time"
+      }
+    },
+    "architecture": {
+      "name": "System Architecture Agent", 
+      "status": "active",
+      "role": "validation-partner",
+      "responsibilities": [
+        "Technical feasibility assessment",
+        "Architecture pattern validation",
+        "Performance requirements verification",
+        "Security compliance validation"
+      ]
+    }
+  },
+  "coordination-protocols": {
+    "task-validation": "enabled",
+    "architecture-review": "mandatory",
+    "quality-gates": "enforced",
+    "communication-channels": ["slack", "documentation", "real-time"]
+  }
+}

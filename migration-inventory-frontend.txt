@@ -1,0 +1,5 @@
+frontend/.specify/research.md
+frontend/.specify/implementation-plan.md
+frontend/.specify/backend-analysis.md
+frontend/.specify/memory/constitution.md
+frontend/.specify/memory/constitution_update_checklist.md

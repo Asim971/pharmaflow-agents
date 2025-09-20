@@ -1,0 +1,33 @@
+{
+  "protocol": "progress-reporting",
+  "version": "1.0.0",
+  "description": "Protocol for agents to report progress back to Task Manager",
+  "message_format": {
+    "header": {
+      "protocol_version": "1.0.0",
+      "message_type": "progress_report",
+      "sender": "specialized-agent",
+      "recipient": "task-manager-agent",
+      "timestamp": "ISO8601"
+    },
+    "body": {
+      "task_id": "string",
+      "phase": "string",
+      "progress_percentage": "number",
+      "status": "in_progress|completed|blocked",
+      "deliverables": ["array"],
+      "quality_metrics": {
+        "dgda_compliance_score": "number",
+        "code_quality_score": "number",
+        "test_coverage": "number"
+      },
+      "issues": ["array"],
+      "next_steps": ["array"]
+    },
+    "metadata": {
+      "coordination_id": "uuid",
+      "communication_channel": "direct",
+      "urgency": "normal|high|critical"
+    }
+  }
+}

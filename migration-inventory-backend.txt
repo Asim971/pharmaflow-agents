@@ -1,0 +1,17 @@
+Pharma_App/.specify/research.md
+Pharma_App/.specify/implementation-plan.md
+Pharma_App/.specify/scripts/bash/setup-plan.sh
+Pharma_App/.specify/scripts/bash/get-feature-paths.sh
+Pharma_App/.specify/scripts/bash/create-new-feature.sh
+Pharma_App/.specify/scripts/bash/check-task-prerequisites.sh
+Pharma_App/.specify/scripts/bash/common.sh
+Pharma_App/.specify/scripts/bash/update-agent-context.sh
+Pharma_App/.specify/scripts/bash/pharmaceutical-agent-bridge.sh
+Pharma_App/.specify/templates/pharmaceutical-spec-template.md
+Pharma_App/.specify/templates/tasks-template.md
+Pharma_App/.specify/templates/agent-file-template.md
+Pharma_App/.specify/templates/spec-template.md
+Pharma_App/.specify/templates/plan-template.md
+Pharma_App/.specify/templates/pharmaceutical-tasks-template.md
+Pharma_App/.specify/memory/constitution.md
+Pharma_App/.specify/memory/constitution_update_checklist.md

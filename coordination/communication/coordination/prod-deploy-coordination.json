@@ -1,0 +1,90 @@
+{
+  "coordination_session": {
+    "id": "PROD_DEPLOY_COORD_001",
+    "task_id": "PROD_DEPLOY_PREP_001",
+    "start_timestamp": "2025-09-18T04:43:56+06:00",
+    "status": "active",
+    "coordinator": "task-manager-agent"
+  },
+  "participating_agents": [
+    {
+      "agent_name": "task-manager-agent",
+      "role": "coordinator",
+      "capabilities": ["task_coordination", "progress_tracking", "quality_gate_management"],
+      "status": "active"
+    },
+    {
+      "agent_name": "prompt-builder-agent",
+      "role": "prompt_engineering",
+      "capabilities": ["pharmaceutical_prompts", "dgda_compliance_context", "quality_assurance"],
+      "status": "active"
+    },
+    {
+      "agent_name": "implementation-agents",
+      "role": "task_execution",
+      "capabilities": ["code_generation", "testing", "deployment_preparation"],
+      "status": "ready"
+    }
+  ],
+  "communication_channels": {
+    "task_assignment": "protocols/task-assignment-protocol.json",
+    "progress_reporting": "protocols/progress-reporting-protocol.json",
+    "quality_validation": "protocols/quality-gate-protocol.json"
+  },
+  "current_phase": {
+    "name": "Phase 1: Compliance Validation",
+    "description": "Validate DGDA API integration and data security",
+    "assigned_agents": ["implementation-agents"],
+    "quality_gates": ["dgda_compliance_gate"],
+    "estimated_duration_days": 2,
+    "start_date": "2025-09-18",
+    "target_completion": "2025-09-20"
+  },
+  "task_breakdown": {
+    "phase_1_compliance_validation": {
+      "subtasks": [
+        "DGDA API integration testing",
+        "Data security verification",
+        "Audit trail readiness validation"
+      ],
+      "assigned_agent": "implementation-agents",
+      "status": "pending",
+      "dependencies": []
+    },
+    "phase_2_infrastructure_preparation": {
+      "subtasks": [
+        "Production environment setup",
+        "Database migration validation",
+        "Load testing and optimization"
+      ],
+      "assigned_agent": "implementation-agents",
+      "status": "pending",
+      "dependencies": ["phase_1_compliance_validation"]
+    },
+    "phase_3_security_monitoring": {
+      "subtasks": [
+        "Security assessment",
+        "Monitoring setup",
+        "Production deployment validation"
+      ],
+      "assigned_agent": "implementation-agents",
+      "status": "pending",
+      "dependencies": ["phase_2_infrastructure_preparation"]
+    }
+  },
+  "quality_assurance": {
+    "prompt_builder_integration": {
+      "purpose": "Ensure all task communications include proper pharmaceutical context and DGDA compliance",
+      "validation_templates": [
+        "dgda-compliance-template.md",
+        "customer-management-template.md"
+      ],
+      "monitoring_active": true
+    },
+    "progress_tracking": {
+      "frequency": "daily",
+      "metrics": ["task_completion", "quality_gate_status", "blocker_resolution"],
+      "reporting_enabled": true
+    }
+  }
+}
